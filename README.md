@@ -22,4 +22,4 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ## Learn More
 
-Repositório para testar o banco clickhouse(colunar) para fazer analise de alto volume de dados, além de agente para fazer as consultas, conforme requisitado via prompt no agente de AI.
+Repositório para testar o banco clickhouse(colunar) para fazer analise de alto volume de dados, além de agente para fazer as consultas, conforme é requisitado via prompt no agente de AI.
